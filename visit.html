@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+padding: 0px;
+margin: 0px;
+}
+
+.main{
+width: 100%;
+height: 3400px;
+background-color: black;
+position: relative;
+}
+
+.head{
+width: 100%;
+height: 80px;
+}
+
+.lhead{
+width: 750px;
+height: 80px;
+float: left;
+}
+
+.rhead{
+width: 500px;
+height: 80px;
+float: left;
+}
+
+
+.lhead p{
+color: #888888;
+font-family: Bahnschrift;
+padding-top: 60px;
+padding-left: 30px;
+float: left;
+padding-right: 80px;
+}
+
+.lhead ul li{
+float: left;
+list-style: none;
+padding-left: 20px;
+padding-top: 60px;
+font-size: 15px;
+}
+
+.lhead ul li a{
+text-decoration: none;
+color: #888888;
+font-family: Bahnschrift;
+}
+
+.lhead ul li a:hover{
+text-decoration: underline;
+}
+.lhead img{
+width: 190px;
+height: 120px;
+position: absolute;
+top: 0px;
+left: 645px;
+}
+
+.rhead ul li{
+float: left;
+list-style: none;
+padding-left: 20px;
+padding-top: 60px;
+font-size: 15px;
+}
+
+.rhead ul li a{
+text-decoration: none;
+color: #888888;
+font-family: Bahnschrift;
+}
+
+.rhead ul li a:hover{
+text-decoration: underline;
+}
+
+.rhead{
+margin-left: 450px;
+}
+
+.cover{
+    position: absolute;
+    top: 150px;
+    left: 100px;
+}
+.cover1{
+    position: absolute;
+    top: 700px;
+    left: 200px;
+}
+.cover1 h1{
+    color: white;
+    font-size: 150px;
+}
+.info1{
+    width: 1000px;
+    height: 500px;
+    position: absolute;
+    top: 900px;
+    left: 300px;
+    color: white;
+}
+.info1 h3{
+    font-size: 20px;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+.info1 h1{
+    font-size: 50px;
+    width: 1500px;
+    padding-bottom: 30px;
+}
+.info1 p{
+    font-size: 20px;
+    width: 1000px;
+    padding-bottom: 30px;
+}
+.topright{
+    position: absolute;
+    width: 70%;
+    height: 700px;
+    top: 1300px;
+    left: 250px;
+}
+.info2 {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background-color: rgb(0 0 0 / .5);
+    top: 1350px;
+    left: 300px;
+    color: white;
+}
+.info2 h1{
+    font-size: 50px;
+    padding-top: 50px;
+    text-align: center;
+    padding-bottom: 50px;
+}
+.info2 p{
+    font-size: 22px;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 50px;
+}
+.info2 button{
+    height: 60px;
+    width: 250px;
+    margin-top: 20px;
+    border-radius: 30px;
+    border-style: solid;
+    background-color: white;
+    border-color: white;
+    color: black;
+    margin-left: 170px;
+    font-size: 20px;
+}
+.info2 button:hover{
+    background-color: black;
+    color: white;
+}
+.info3{
+    width: 100%;
+    height: 800px;
+    position: absolute;
+    top: 2150px;
+}
+.info3 h1{
+    font-size: 50px;
+    color: white;
+    padding-left: 250px;
+}
+.a1{
+    background-color: pink;
+    height: 400px;
+    width: 400px;
+    float: left;
+    margin-top: 80px;
+    margin-left: 250px;
+    margin-right: 50px;
+    background-image: url(l3.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.a2{
+    background-color: pink;
+    height: 400px;
+    width: 400px;
+    float: left;
+    margin-right: 50px;
+    margin-top: 80px;
+    background-image: url(l2.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.a3{
+    background-color: pink;
+    height: 400px;
+    width: 400px;
+    float: left;
+    margin-top: 80px;
+    background-image: url(l1.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.a1 h1{
+    font-size: 20px;
+    margin-top: 420px;
+    width: 290px;
+    padding-left: 0px;
+}
+.a1 p{
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 15px;
+    font-size: 15px;
+}
+.a1 a{
+    color: #a7a7a7;
+    text-decoration: none;
+    font-size: 20px;
+}
+.a1 a:hover{
+    text-decoration: underline;
+}
+.a2 h1{
+    font-size: 20px;
+    margin-top: 420px;
+    width: 290px;
+    padding-left: 0px;
+}
+.a2 p{
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 15px;
+    font-size: 15px;
+}
+.a2 a{
+    color: #a7a7a7;
+    text-decoration: none;
+    font-size: 20px;
+}
+.a2 a:hover{
+    text-decoration: underline;
+}
+.a3 h1{
+    font-size: 20px;
+    margin-top: 420px;
+    width: 290px;
+    padding-left: 0px;
+}
+.a3 p{
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 15px;
+    font-size: 15px;
+}
+.a3 a{
+    color: #a7a7a7;
+    text-decoration: none;
+    font-size: 20px;
+}
+.a3 a:hover{
+    text-decoration: underline;
+}
+.a0{
+    height: 300px;
+    width: 1000px;
+    position: absolute;
+    top: 3000px;
+    left: 500px;
+}
+.old7{
+    height: 250px;
+    width: 250px;
+    margin-top: 30px;
+    float: left;
+}
+.a0 h1{
+    font-size: 50px;
+    margin-left: 20px;
+    margin-top: 30px;
+    width: 1000px;
+    padding-top:10px;
+    margin-bottom: 30px;
+}
+.a0 p{
+    color: white;
+    font-size: 20px;
+    padding-top: 20px;
+    width: 730px;
+}
+.a0 button{
+    height: 40px;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    border-color: white;
+    color: white;
+}
+.a0 button:hover{
+    background-color: white;
+    color: black;
+}
+</style>
+</head>
+<body>
+<div class="main">
+ <div class="head">
+  
+  <div class="lhead">
+   <p>18/06</p>
+   <ul>
+   <li><a href="home.html">HOME</a></li>
+    <li><a href="product.html">OUR PRODUCTS</a></li>
+	<li><a href="process.html">PROCESS</a></li>
+	<li><a href="ourstory.html">OUR STORY</a></li>
+   </ul>
+    <img src="jdf.png">
+  </div>
+  <div class="rhead">
+   <ul>
+    <li><a href="">RECIPES</a></li>
+	<li><a href="">BUY A BARREL</a></li>
+	<li><a href="visit.html">VISIT US</a></li>
+   </ul>
+  </div>
+  </div>
+  <img class="cover" src="cover.webp" alt="">
+  <div class="cover1"><h1>VISIT US</h1></div>
+  <div class="info1">
+    <h3>WELCOME HOME</h3>
+    <h1>WELCOME TO JACK DANIEL’S HOMEPLACE</h1>
+    <p>Step into the heart of Jack Daniel’s, where the spirit of independence and craftsmanship thrives. Nestled in Lynchburg, Tennessee, our distillery is more than just a place where whiskey is made—it's a testament to Jack’s legacy.</p>
+    <p>Whether you're a long-time friend of Jack or a new enthusiast eager to learn, we invite you to explore, savor, and immerse yourself in the stories that have shaped our legendary brand. Here, every visit is a celebration of quality, heritage, and the bold spirit that inspires us all.</p>
+  </div>
+  <img class="topright" src="topright.webp" alt="">
+  <div class="info2">
+    <h1>DISTILLERY TOURS</h1>
+    <P>We love entertaining our guests just about as much as we love making Tennessee Whiskey here at the Jack Daniel Distillery. And like any good host, we’re always more than happy to show you around the place. We offer a variety of distillery tours to fit your visit and help you get better acquainted with the home of Jack Daniel’s.</P>
+    <button>TOUR OPTION</button>
+  </div>
+  <div class="info3">
+    <h1>EXPLORE LYNCHBURG</h1>
+    <div class="a1">
+        <h1>LYNCHBURG HARDWARE AND GENERAL STORE</h1>
+        <p>
+            Stop in and shop our Jack Daniel's memorabilia - clothing, glassware, barrel products, and more.
+        </p>
+        <a href="learn1.html">LEARN MORE ></a>
+    </div>
+    <div class="a2">
+        <h1>MISS MARRY BOB'S RESTAURANT</h1>
+        <p>
+            Serving up a traditional Southern dining experience since 1908. Bring an appetite
+        </p>
+        <a href="#">LEARN MORE ></a>
+    </div>
+    <div class="a3">
+        <h1>WHITE RABBIT BOTTLE SHOP</h1>
+        <p>
+            Experience Lynchburg's Finest at White Rabbit Bottle Shop
+        </p>
+        <a href="#">LEARN MORE ></a>
+    </div>
+  </div>
+    <div class="a0">
+        <img class="old7" src="old7.svg" alt="">
+        <h1>BECOME A FREIND OF JACK</h1>
+        <P>Since 1866 Jack Daniel’s has been making friends all over the world. We'd like to invite you to become a friend of Jack too.</P>
+        <button>JOIN NOW</button>
+    </div>
+  </div>
+</body>
+</html>

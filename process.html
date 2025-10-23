@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+padding: 0px;
+margin: 0px;
+}
+
+.main{
+width: 100%;
+height: 6000px;
+background-color: black;
+position: relative;
+}
+
+.head{
+width: 100%;
+height: 80px;
+}
+
+.lhead{
+width: 750px;
+height: 80px;
+float: left;
+}
+
+.rhead{
+width: 500px;
+height: 80px;
+float: left;
+}
+
+
+.lhead p{
+color: #888888;
+font-family: Bahnschrift;
+padding-top: 60px;
+padding-left: 30px;
+float: left;
+padding-right: 80px;
+}
+
+.lhead ul li{
+float: left;
+list-style: none;
+padding-left: 20px;
+padding-top: 60px;
+font-size: 15px;
+}
+
+.lhead ul li a{
+text-decoration: none;
+color: #888888;
+font-family: Bahnschrift;
+}
+
+.lhead ul li a:hover{
+text-decoration: underline;
+}
+.lhead img{
+width: 190px;
+height: 120px;
+position: absolute;
+top: 0px;
+left: 645px;
+}
+
+.rhead ul li{
+float: left;
+list-style: none;
+padding-left: 20px;
+padding-top: 60px;
+font-size: 15px;
+}
+
+.rhead ul li a{
+text-decoration: none;
+color: #888888;
+font-family: Bahnschrift;
+}
+
+.rhead ul li a:hover{
+text-decoration: underline;
+}
+
+.rhead{
+margin-left: 450px;
+}
+.main video{
+    width: 1710px;
+    margin-top: 50px;
+    height: 800px;
+}
+.main h1{
+    color: white;
+    margin-left: 200px;
+    font-size: 100px;
+    width: 800px;
+}
+.cave{
+    position: absolute;
+    width: 500px;
+    height: 700px;
+    left: 200px;
+}
+.spring{
+    width: 700px;
+    height: 300px;
+    position: absolute;
+    left: 850px;
+}
+.info1{
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    left: 850px;
+    top: 1500px;
+}
+.info1 p{
+    color: white;
+    font-size: 20px;
+    padding-top: 20px;
+}
+.info1 h1{
+    font-size: 50px;
+    margin-left: 0px;
+    width: 600px;
+    padding-top:10px;
+    margin-bottom: 30px;
+}
+.info1 button{
+    height: 40px;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    border-color: white;
+    color: white;
+}
+.info1 button:hover{
+    background-color: white;
+    color: black;
+}
+.charcoal{
+    width: 700px;
+    height: 300px;
+    position: absolute;
+    top: 2100px;
+    left: 200px;
+}
+.char1{
+    width: 700px;
+    height: 800px;
+    position: absolute;
+    top: 2100px;
+    left: 800px;
+}
+.info2{
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    left: 200px;
+    top: 2450px;
+}
+.info2 p{
+    color: white;
+    font-size: 20px;
+    padding-top: 20px;
+}
+.info2 h1{
+    font-size: 50px;
+    margin-left: 0px;
+    width: 600px;
+    padding-top:10px;
+    margin-bottom: 30px;
+}
+.info2 button{
+    height: 40px;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    border-color: white;
+    color: white;
+}
+.info2 button:hover{
+    background-color: white;
+    color: black;
+}
+.men{
+    position: absolute;
+    width: 550px;
+    height: 700px;
+    left: 200px;
+    top: 3000px;
+}
+.men1{
+    width: 700px;
+    height: 300px;
+    position: absolute;
+    left: 850px;
+    top: 3000px;
+}
+.info3{
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    left: 850px;
+    top: 3350px;
+}
+.info3 p{
+    color: white;
+    font-size: 20px;
+    padding-top: 20px;
+}
+.info3 h1{
+    font-size: 50px;
+    margin-left: 0px;
+    width: 600px;
+    padding-top:10px;
+    margin-bottom: 30px;
+}
+.info3 button{
+    height: 40px;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    border-color: white;
+    color: white;
+}
+.info3 button:hover{
+    background-color: white;
+    color: black;
+}
+.barrel1{
+    width: 700px;
+    height: 350px;
+    position: absolute;
+    top: 3900px;
+    left: 200px;
+}
+.barr2{
+    width: 500px;
+    height: 700px;
+    position: absolute;
+    top: 3950px;
+    left: 900px;
+}
+.info4{
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    left: 200px;
+    top: 4300px;
+}
+.info4 p{
+    color: white;
+    font-size: 20px;
+    padding-top: 20px;
+}
+.info4 h1{
+    font-size: 50px;
+    margin-left: 0px;
+    width: 600px;
+    padding-top:10px;
+    margin-bottom: 30px;
+}
+.info4 button{
+    height: 40px;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    border-color: white;
+    color: white;
+}
+.info4 button:hover{
+    background-color: white;
+    color: black;
+}
+.a0{
+    height: 300px;
+    width: 1000px;
+    position: absolute;
+    top: 4750px;
+    left: 400px;
+}
+.old7{
+    height: 250px;
+    width: 250px;
+    margin-top: 30px;
+    float: left;
+}
+.a0 h1{
+    font-size: 50px;
+    margin-left: 20px;
+    margin-top: 30px;
+    width: 1000px;
+    padding-top:10px;
+    margin-bottom: 30px;
+}
+.a0 p{
+    color: white;
+    font-size: 20px;
+    padding-top: 20px;
+    width: 730px;
+}
+.a0 button{
+    height: 40px;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    border-color: white;
+    color: white;
+}
+.a0 button:hover{
+    background-color: white;
+    color: black;
+}
+.last{
+    position: absolute;
+    height: 700px;
+    width: 1200px;
+    top: 5150px;
+    left: 300px;
+}
+.lefttop{
+    width: 550px;
+    height: 400px;
+    position: absolute;
+    top: 5600px;
+    left: 200px;
+}
+.topright{
+    width: 550px;
+    height: 400px;
+    position: absolute;
+    top: 5000px;
+    left: 1100px;
+}
+.upper{
+    position: absolute;
+    height: 300px;
+    width: 500px;
+    top: 5700px;
+    left: 1000px;
+}
+.upper H1{
+    font-size: 50px;
+    margin-left: 0px;
+    width: 500px;
+    margin-top: 103px;
+}
+.upper button{
+    height: 40px;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    border-color: white;
+    color: white;
+    margin-left: 150px;
+}
+.upper button:hover{
+    background-color: white;
+    color: black;
+}
+ </style>
+</head>
+<body>
+    <div class="main">
+ <div class="head">
+  
+  <div class="lhead">
+   <p>18/06</p>
+   <ul>
+   <li><a href="home.html">HOME</a></li>
+    <li><a href="product.html">OUR PRODUCTS</a></li>
+	<li><a href="process.html">PROCESS</a></li>
+	<li><a href="ourstory.html">OUR STORY</a></li>
+   </ul>
+    <img src="jdf.png">
+  </div>
+  <div class="rhead">
+   <ul>
+    <li><a href="">RECIPES</a></li>
+	<li><a href="">BUY A BARREL</a></li>
+	<li><a href="visit.html">VISIT US</a></li>
+   </ul>
+  </div>
+  
+ </div>
+    <video autoplay muted loop class="video1">
+	<source src="process.mp4" type="video/mp4">
+	</video>
+    <h1>HOW JACK IS MADE</h1>
+    <img class="cave" src="cave.webp" alt="">
+    <img class="spring" src="spring.webp" alt="">
+
+    <div class="info1">
+        <p>THE CAVE SPRING</p>
+        <h1>EVERY DROP STARTS RIGHT HERE</h1>
+        <p>Jack’s not-so-secret ingredient—limestone spring water—lives within the depths of a two-mile deep cave situated in the heart of Lynchburg, Tennessee.</p>
+        <button>LEARN MORE</button>
+    </div>
+
+    <img class="charcoal" src="charcoal.webp" alt="">
+    <img class="char1" src="char1.webp" alt="">
+
+    <div class="info2">
+        <p>CRAFTING CHARCOAL</p>
+        <h1>IF YOU WANT SOMETHING DONE RIGHT...</h1>
+        <p>Every drop of our whiskey is charcoal mellowed. And the charcoal matters. So we make it ourself. It’s tough work, but nothing good comes easy.</p>
+        <button>LEARN MORE</button>
+    </div>
+
+    <img class="men" src="men.webp" alt="">
+    <img class="men1" src="men1.webp" alt="">
+
+    <div class="info3">
+        <p>MATURING</p>
+        <h1>TIME IS AN INGREDIENT</h1>
+        <p>Our whiskey goes into the barrel colorless and raw. Years later, it will pour out a beautiful amber, its rawness turned smooth and complex. Exactly how many years later? That’s a question decided by Mother Nature and Father Time.</p>
+        <button>LEARN MORE</button>
+    </div>   
+    
+    <img class="barrel1" src="barrel1.webp" alt="">
+    <img class="barr2" src="barr2.webp" alt="">
+
+    <div class="info4">
+        <p>OUR BARRELS</p>
+        <h1>THE BARREL GOES INTO THE WHISKEY</h1>
+        <p>A barrel is more than a container for whiskey. It’s an ingredient. That’s why we proudly age in new, handcrafted white oak barrels, the same way we’ve been doing for more than 150 years.</p>
+        <button>LEARN MORE</button>
+    </div>   
+
+    <div class="a0">
+        <img class="old7" src="old7.svg" alt="">
+        <h1>BECOME A FREIND OF JACK</h1>
+        <P>Since 1866 Jack Daniel’s has been making friends all over the world. We'd like to invite you to become a friend of Jack too.</P>
+        <button>JOIN NOW</button>
+    </div>
+    <img class="last" src="last.webp" alt="">
+    <img class="lefttop" src="lefttop.webp" alt="">
+    <img class="topright" src="topright.webp" alt="">
+    <div class="upper">
+        <h1>VISIT OUR DISTILLERY</h1>
+        <button>PLAN & EXPLORE</button>
+    </div>
+</div>
+</body>
+</html>
